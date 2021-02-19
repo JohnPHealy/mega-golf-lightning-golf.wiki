@@ -1,4 +1,4 @@
-**Welcome to the Lightning Golf wiki**
+**Welcome to the Lightning Golf Wiki**
 
 Traverse through a cloud-covered sky and golf your way to the top.
 
