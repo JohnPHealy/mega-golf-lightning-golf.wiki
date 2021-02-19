@@ -6,4 +6,5 @@ Though I warn you...
 
 Do not be fooled by their fluffy facade, the sky is an unforgiving space if you fly to far you may find yourself falling through the clouds.
 
+![](https://media.discordapp.net/attachments/805766028436308008/812340800142049320/unknown.png)
 ![](https://media.discordapp.net/attachments/805766028436308008/806488422473531402/unknown.png)
